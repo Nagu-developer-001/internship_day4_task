@@ -1,1 +1,2 @@
 # internship_day4_task
+This project is a simple multi-page website created using HTML and CSS. It contains Home, About, and Contact pages connected through a common navigation menu. A single CSS file is used to maintain a consistent layout and design across all pages. The active page is highlighted in the navigation bar for better user experience. The project follows a clean folder structure and proper file linking. This website was built as part of a web development internship task.
